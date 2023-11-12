@@ -8,6 +8,7 @@ This game is a quiz where the user enters the US state names. It adds the entere
 * Backend: Python 3
 
 # Code
+1. main.py
 ```Python
 # <---- Import Statements ---->
 from turtle import Turtle, Screen
@@ -77,4 +78,14 @@ while game_is_on:
 
 screen.exitonclick()
 ```
+2. repeated_answers.py
+```Python
+def detect_repeated_ans(list_to_check, answer):
+    if len(list_to_check) == 0:
+        return None
 
+    elif len(list_to_check) > 0:
+        for element in list_to_check:
+            if element.lower() == answer:
+                return True
+```
